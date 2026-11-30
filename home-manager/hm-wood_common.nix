@@ -39,6 +39,7 @@
 
 		# Social
 		wechat
+		telegram-desktop
 
 		# 3D printer
 		prusa-slicer
@@ -56,6 +57,7 @@
 
 		# Editer
 		obsidian
+		notepad-next
 
 		# driver
 		nextcloud-client
@@ -70,11 +72,14 @@
 		# EDA-tools
 		kicad
 
+		# AI
+		codex
+
 		# develop
 		gnumake
 		meld
 		arduino-ide
-		vscode
+		vscodium
 		git-credential-manager
 
 		# Rust
