@@ -35,7 +35,6 @@
 		appimage-run
 		rclone
 		fastfetch
-		synergy
 
 		# Social
 		wechat
