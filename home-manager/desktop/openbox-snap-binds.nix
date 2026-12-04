@@ -25,12 +25,38 @@ let
           <action name="Unmaximize"><direction>horizontal</direction></action>
           <action name="If">
             <query target="default"><name>qterminal</name></query>
-            <then><action name="MoveResizeTo"><width client="yes">101/200</width></action></then>
-            <else><action name="MoveResizeTo"><width client="yes">1/2</width></action></else>
+            <then><action name="MoveResizeTo"><width client="no">1/2</width></action></then>
+            <else><action name="MoveResizeTo"><width client="no">1/2</width></action></else>
           </action>
           <action name="MoveResizeTo">
-            <x client="yes">50%</x>
-            <x client="yes">-0</x>
+            <x client="no">50%</x>
+            <x client="no">-0</x>
+          </action>
+        </else></action>
+      </keybind>
+
+      <keybind key="W-Left">
+        <action name="Raise"/>
+        <action name="If"><query target="default">
+          <maximized>no</maximized>
+          <maximizedvertical>yes</maximizedvertical>
+        </query><then>
+          <action name="Maximize"/>
+        </then><else>
+          <action name="If"><query target="default">
+            <maximizedhorizontal>no</maximizedhorizontal>
+          </query><then>
+            <action name="Maximize"><direction>vertical</direction></action>
+          </then></action>
+          <action name="Unmaximize"><direction>horizontal</direction></action>
+          <action name="If">
+            <query target="default"><name>qterminal</name></query>
+            <then><action name="MoveResizeTo"><width client="no">1/2</width></action></then>
+            <else><action name="MoveResizeTo"><width client="no">1/2</width></action></else>
+          </action>
+          <action name="MoveResizeTo">
+            <x client="no">0%</x>
+            <x client="no">50%</x>
           </action>
         </else></action>
       </keybind>
@@ -51,12 +77,12 @@ let
           <action name="Unmaximize"><direction>vertical</direction></action>
           <action name="If">
             <query target="default"><name>qterminal</name></query>
-            <then><action name="MoveResizeTo"><height client="yes">101/200</height></action></then>
-            <else><action name="MoveResizeTo"><height client="yes">1/2</height></action></else>
+            <then><action name="MoveResizeTo"><height client="no">1/2</height></action></then>
+            <else><action name="MoveResizeTo"><height client="no">1/2</height></action></else>
           </action>
           <action name="MoveResizeTo">
-            <y client="yes">-50%</y>
-            <x client="yes">0</x>
+            <y client="no">-50%</y>
+            <x client="no">0</x>
           </action>
         </else></action>
       </keybind>
@@ -77,14 +103,51 @@ let
           <action name="Unmaximize"><direction>vertical</direction></action>
           <action name="If">
             <query target="default"><name>qterminal</name></query>
-            <then><action name="MoveResizeTo"><height client="yes">101/200</height></action></then>
-            <else><action name="MoveResizeTo"><height client="yes">1/2</height></action></else>
+            <then><action name="MoveResizeTo"><height client="no">1/2</height></action></then>
+            <else><action name="MoveResizeTo"><height client="no">1/2</height></action></else>
           </action>
           <action name="MoveResizeTo">
-            <y client="yes">50%</y>
-            <y client="yes">-0</y>
+            <y client="no">50%</y>
+            <y client="no">-0</y>
           </action>
         </else></action>
+      </keybind>
+
+      <!-- Four fixed quadrants: Super + numeric keypad layout. -->
+      <keybind key="W-KP_7">
+        <action name="MoveResizeTo">
+          <x client="no">0</x>
+          <y client="no">0</y>
+          <width client="no">1/2</width>
+          <height client="no">1/2</height>
+        </action>
+      </keybind>
+
+      <keybind key="W-KP_9">
+        <action name="MoveResizeTo">
+          <x client="no">-0</x>
+          <y client="no">0</y>
+          <width client="no">1/2</width>
+          <height client="no">1/2</height>
+        </action>
+      </keybind>
+
+      <keybind key="W-KP_1">
+        <action name="MoveResizeTo">
+          <x client="no">0</x>
+          <y client="no">-0</y>
+          <width client="no">1/2</width>
+          <height client="no">1/2</height>
+        </action>
+      </keybind>
+
+      <keybind key="W-KP_3">
+        <action name="MoveResizeTo">
+          <x client="no">-0</x>
+          <y client="no">-0</y>
+          <width client="no">1/2</width>
+          <height client="no">1/2</height>
+        </action>
       </keybind>
     </root>
   '';
